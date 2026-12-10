@@ -1,6 +1,7 @@
 {
-  "versionName": "0.5.1",
-  "versionCode": 6,
-  "url": "https://github.com/awakenining4-crypto/freeworld-releases/releases/download/v0.5.1/freeworld-v0.5.1.apk",
-  "notes": "Checks this public page for updates, so downloads still work without a login."
+  "versionName": "0.6.0",
+  "versionCode": 7,
+  "url": "https://github.com/awakenining4-crypto/freeworld-releases/releases/download/v0.6.0/freeworld-v0.6.0.apk",
+  "notes": "Email sign-in, one-time 10 GB (once per email and per phone), self-updating.",
+  "sha256": "8649dff9a9867c5dd6b0509be20ce05a6a7c2e70bc89135f913e75ad0a905e2e"
 }
